@@ -79,17 +79,20 @@ background:linear-gradient(rgba(20,12,15,.58),rgba(20,12,15,.58)),url(https://im
 .s1 .cap{text-align:center;padding:24px 20px 0}
 .s1 .cap h3{font-size:22px;margin-bottom:10px}
 .s1 .cap p{color:var(--muted);font-size:14px;margin-bottom:18px}
-.s1 .arr.p{left:-60px;top:220px}.s1 .arr.n{right:-60px;top:220px}
+.s1 .arr.p{left:-60px;top:220px}
+.s1 .arr.n{right:-60px;top:220px}
 
 .s2{max-width:1140px;margin:0 auto;background:#f1f1f1}
 .s2 .slide{display:grid;grid-template-columns:1fr 1fr}
 .s2 .tx{padding:50px 70px;display:flex;flex-direction:column;justify-content:center;text-align:center}
 .s2 .tx p{font-size:16px;margin-bottom:20px}
 .s2 .tx h3{font-size:18px;text-transform:uppercase;letter-spacing:1px}
-.s2 .ph{min-height:440px}
+.s2 .ph{position:relative;min-height:440px}
+.s2 .ph img{position:absolute;top:0;left:0;width:100%;height:100%}
 .s2 .slide:hover img{transform:scale(1.05)}
 .s2 .arr{background:transparent;border:0;font-size:26px;width:36px;height:36px}
-.s2 .arr.p{left:16px}.s2 .arr.n{left:calc(50% - 52px)}
+.s2 .arr.p{left:16px}
+.s2 .arr.n{left:calc(50% - 52px)}
 .s2 .dots{position:absolute;bottom:22px;left:0;width:50%;margin:0}
 
 /* Сетка букетов */
@@ -182,7 +185,10 @@ footer{background:#2b2829;color:rgba(255,255,255,.7);padding:26px 0;font-size:13
 .ft{display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px}
 .ft span:last-child{color:var(--pink);letter-spacing:1px}
 
-@media(max-width:1250px){.s1 .arr.p{left:6px}.s1 .arr.n{right:6px}}
+@media(max-width:1250px){
+ .s1 .arr.p{left:6px}
+ .s1 .arr.n{right:6px}
+}
 @media(max-width:900px){
  .burger{display:block}
  .hd>.btn{display:none}
@@ -195,21 +201,23 @@ footer{background:#2b2829;color:rgba(255,255,255,.7);padding:26px 0;font-size:13
  .grid3,.cards{grid-template-columns:repeat(2,1fr)}
  .rows{grid-template-columns:1fr}
  .s2 .slide{grid-template-columns:1fr}
- .s2 .tx{padding:40px 60px 60px}
+ .s2 .tx{padding:40px 60px 70px}
  .s2 .ph{min-height:300px;order:-1}
  .s2 .arr.n{left:auto;right:16px}
  .s2 .arr{top:auto;bottom:14px;transform:none}
  .s2 .arr:hover{transform:scale(1.1)}
  .s2 .dots{width:100%}
- .s1 .ph{height:320px}.s1 .arr.p,.s1 .arr.n{top:160px}
+ .s1 .ph{height:320px}
+ .s1 .arr.p,.s1 .arr.n{top:160px}
 }
 @media(max-width:560px){
  .feat,.grid3,.cards,.team{grid-template-columns:1fr}
  .tile .ph{height:280px}
  .gal{gap:8px}
  .hero{min-height:580px}
- .row{flex-direction:column}.row .ph{flex:none;width:100%;height:200px}
- .s2 .tx{padding:30px 50px 60px}
+ .row{flex-direction:column}
+ .row .ph{flex:none;width:100%;height:200px}
+ .s2 .tx{padding:30px 50px 70px}
  .nf input{min-width:100%}
  .ft{justify-content:center;text-align:center}
 }
@@ -264,9 +272,9 @@ footer{background:#2b2829;color:rgba(255,255,255,.7);padding:26px 0;font-size:13
    <p class="sub">Советы наших флористов о том, как выбирать и сохранять цветы.</p>
    <div class="slider s1" data-slider>
     <div class="vp"><div class="track">
-     <div class="slide"><div class="ph"><img src="https://images.unsplash.com/photo-1522057384400-681b421cfebc?w=1000&q=75&auto=format&fit=crop" alt="Флорист собирает букет" loading="lazy"></div><div class="cap"><h3>Секреты насыщенной красоты</h3><p>Яркие акценты и свежая зелень делают букет живым и выразительным.</p><a href="#contacts" class="more">Узнать больше</a></div></div>
-     <div class="slide"><div class="ph"><img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=1000&q=75&auto=format&fit=crop" alt="Букет в мастерской" loading="lazy"></div><div class="cap"><h3>Яркие цветы для дома</h3><p>Регулярно меняйте воду, подрезайте стебли и держите букет вдали от прямого солнца.</p><a href="#contacts" class="more">Узнать больше</a></div></div>
-     <div class="slide"><div class="ph"><img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?w=1000&q=75&auto=format&fit=crop" alt="Свежие цветы" loading="lazy"></div><div class="cap"><h3>Свежесть на каждый день</h3><p>Мы берём цветы только у проверенных поставщиков и собираем букет в день заказа.</p><a href="#contacts" class="more">Узнать больше</a></div></div>
+     <div class="slide"><div class="ph"><img src="https://images.unsplash.com/photo-1522057384400-681b421cfebc?w=1000&q=75&auto=format&fit=crop" alt="Флорист собирает букет"></div><div class="cap"><h3>Секреты насыщенной красоты</h3><p>Яркие акценты и свежая зелень делают букет живым и выразительным.</p><a href="#contacts" class="more">Узнать больше</a></div></div>
+     <div class="slide"><div class="ph"><img src="https://images.unsplash.com/photo-1468327768560-75b778cbb551?w=1000&q=75&auto=format&fit=crop" alt="Букет в мастерской"></div><div class="cap"><h3>Яркие цветы для дома</h3><p>Регулярно меняйте воду, подрезайте стебли и держите букет вдали от прямого солнца.</p><a href="#contacts" class="more">Узнать больше</a></div></div>
+     <div class="slide"><div class="ph"><img src="https://images.unsplash.com/photo-1462275646964-a0e3386b89fa?w=1000&q=75&auto=format&fit=crop" alt="Свежие цветы"></div><div class="cap"><h3>Свежесть на каждый день</h3><p>Мы берём цветы только у проверенных поставщиков и собираем букет в день заказа.</p><a href="#contacts" class="more">Узнать больше</a></div></div>
     </div></div>
     <button class="arr p" aria-label="Назад">‹</button><button class="arr n" aria-label="Вперёд">›</button>
     <div class="dots"></div>
@@ -274,18 +282,18 @@ footer{background:#2b2829;color:rgba(255,255,255,.7);padding:26px 0;font-size:13
   </div>
  </section>
 
- <!-- Букеты для вдохновения -->
+ <!-- Популярные букеты -->
  <section id="catalog">
   <div class="wrap">
    <h2 class="title">Популярные букеты</h2>
    <p class="sub">Выбор наших флористов и любимые композиции клиентов.</p>
    <div class="grid3">
-    <div class="tile"><h3>Пионы <span>— от 2500 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=700&q=75&auto=format&fit=crop" alt="Букет пионов" loading="lazy"></div></div>
-    <div class="tile"><h3>Тюльпаны <span>— от 1800 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=700&q=75&auto=format&fit=crop" alt="Букет тюльпанов" loading="lazy"></div></div>
-    <div class="tile"><h3>Нежные розы <span>— от 3200 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=700&q=75&auto=format&fit=crop" alt="Букет роз" loading="lazy"></div></div>
-    <div class="tile"><h3>Полевой микс <span>— от 2200 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700&q=75&auto=format&fit=crop" alt="Полевой микс" loading="lazy"></div></div>
-    <div class="tile"><h3>Розовая нежность <span>— от 2900 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=700&q=75&auto=format&fit=crop" alt="Розовый букет" loading="lazy"></div></div>
-    <div class="tile"><h3>Авторский букет <span>— от 3500 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=700&q=75&auto=format&fit=crop" alt="Авторский букет" loading="lazy"></div></div>
+    <div class="tile"><h3>Пионы <span>— от 2500 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1563241527-3004b7be0ffd?w=700&q=75&auto=format&fit=crop" alt="Букет пионов"></div></div>
+    <div class="tile"><h3>Тюльпаны <span>— от 1800 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1455659817273-f96807779a8a?w=700&q=75&auto=format&fit=crop" alt="Букет тюльпанов"></div></div>
+    <div class="tile"><h3>Нежные розы <span>— от 3200 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1561181286-d3fee7d55364?w=700&q=75&auto=format&fit=crop" alt="Букет роз"></div></div>
+    <div class="tile"><h3>Полевой микс <span>— от 2200 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1490750967868-88aa4486c946?w=700&q=75&auto=format&fit=crop" alt="Полевой микс"></div></div>
+    <div class="tile"><h3>Розовая нежность <span>— от 2900 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=700&q=75&auto=format&fit=crop" alt="Розовый букет"></div></div>
+    <div class="tile"><h3>Авторский букет <span>— от 3500 руб.</span></h3><div class="ph"><img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=700&q=75&auto=format&fit=crop" alt="Авторский букет"></div></div>
    </div>
    <div class="center"><a href="#contacts" class="btn">Заказать букет</a></div>
   </div>
@@ -297,8 +305,8 @@ footer{background:#2b2829;color:rgba(255,255,255,.7);padding:26px 0;font-size:13
    <h2 class="title" style="font-size:22px;margin-bottom:30px">Цветы в интерьере</h2>
    <div class="slider s2" data-slider>
     <div class="vp"><div class="track">
-     <div class="slide"><div class="tx"><p>Каждый цветок обладает собственным характером: нежные ромашки напоминают о лете, розы говорят о любви, а яркие тюльпаны приносят весеннее настроение и свежесть.</p><h3>Красивые букеты своими руками</h3></div><div class="ph"><img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=900&q=75&auto=format&fit=crop" alt="Букет с лентами" loading="lazy"></div></div>
-     <div class="slide"><div class="tx"><p>Букет в вазе создаёт уют, наполняет комнату ароматом и превращает обычное пространство в живой уголок.</p><h3>Уют в каждой комнате</h3></div><div class="ph"><img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=900&q=75&auto=format&fit=crop" alt="Букет в интерьере" loading="lazy"></div></div>
+     <div class="slide"><div class="tx"><p>Каждый цветок обладает собственным характером: нежные ромашки напоминают о лете, розы говорят о любви, а яркие тюльпаны приносят весеннее настроение и свежесть.</p><h3>Красивые букеты своими руками</h3></div><div class="ph"><img src="https://images.unsplash.com/photo-1457089328109-e5d9bd499191?w=900&q=75&auto=format&fit=crop" alt="Букет с лентами"></div></div>
+     <div class="slide"><div class="tx"><p>Букет в вазе создаёт уют, наполняет комнату ароматом и превращает обычное пространство в живой уголок.</p><h3>Уют в каждой комнате</h3></div><div class="ph"><img src="https://images.unsplash.com/photo-1519378058457-4c29a0a2efac?w=900&q=75&auto=format&fit=crop" alt="Букет в интерьере"></div></div>
     </div></div>
     <button class="arr p" aria-label="Назад">←</button><button class="arr n" aria-label="Вперёд">→</button>
     <div class="dots"></div>
@@ -373,7 +381,7 @@ footer{background:#2b2829;color:rgba(255,255,255,.7);padding:26px 0;font-size:13
   </div>
  </section>
 
- <!-- Нежные цветы для любимых: команда -->
+ <!-- Нежные цветы для любимых -->
  <section class="grey">
   <div class="wrap">
    <h2 class="title">Нежные цветы для любимых</h2>
